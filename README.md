@@ -7,7 +7,7 @@ urgency (1 = critical, 5 = non-urgent). Patients with the same urgency are treat
 The same patients can also be processed with an ordinary FIFO queue to compare the waiting times.
 
 - Student: Deniz Samed Oztas
-- GitHub: TODO: add the repository link
+- GitHub: https://github.com/denizsamedoztas/hospital-triage
 
 ## Requirements
 
