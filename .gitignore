@@ -1,0 +1,6 @@
+out/
+.idea/workspace.xml
+*.zip
+# the report is added when it is finished
+report/*DRAFT*
+~$*

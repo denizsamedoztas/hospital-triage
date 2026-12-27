@@ -1,0 +1,119 @@
+=== Hospital Patient Priority Management System ===
+
+Clock: 0 min | waiting: 0 | still to arrive: 0 | treated: 0
+ 1  Load patients from file (starts a new shift)
+ 2  Register new patient
+ 3  Treat next patient
+ 4  Show waiting list
+ 5  Find patient by ID
+ 6  Advance clock
+ 7  Treat all remaining patients
+ 8  Shift report
+ 9  Compare priority queue with FIFO queue
+ 0  Exit
+Choose: File name (Enter = data/patients.csv): Loaded 120 patients. A new shift has started.
+
+Clock: 0 min | waiting: 1 | still to arrive: 119 | treated: 0
+ 1  Load patients from file (starts a new shift)
+ 2  Register new patient
+ 3  Treat next patient
+ 4  Show waiting list
+ 5  Find patient by ID
+ 6  Advance clock
+ 7  Treat all remaining patients
+ 8  Shift report
+ 9  Compare priority queue with FIFO queue
+ 0  Exit
+Choose: Minutes to advance (0 to 1440): The clock is now at 60 min.
+
+Clock: 60 min | waiting: 5 | still to arrive: 115 | treated: 0
+ 1  Load patients from file (starts a new shift)
+ 2  Register new patient
+ 3  Treat next patient
+ 4  Show waiting list
+ 5  Find patient by ID
+ 6  Advance clock
+ 7  Treat all remaining patients
+ 8  Shift report
+ 9  Compare priority queue with FIFO queue
+ 0  Exit
+Choose: Waiting list in priority order:
+  1. #2    Vera Novak           urgency 3  arrived   20 min  waiting 40 min
+  2. #3    Zoran Weber          urgency 3  arrived   43 min  waiting 17 min
+  3. #4    Petra Keller         urgency 3  arrived   51 min  waiting 9 min
+  4. #5    Boris Green          urgency 3  arrived   57 min  waiting 3 min
+  5. #1    Zoran Keller         urgency 5  arrived    0 min  waiting 60 min
+
+Clock: 60 min | waiting: 5 | still to arrive: 115 | treated: 0
+ 1  Load patients from file (starts a new shift)
+ 2  Register new patient
+ 3  Treat next patient
+ 4  Show waiting list
+ 5  Find patient by ID
+ 6  Advance clock
+ 7  Treat all remaining patients
+ 8  Shift report
+ 9  Compare priority queue with FIFO queue
+ 0  Exit
+Choose: Waiting times in minutes for the same 120 patients:
+                    Priority queue        FIFO queue
+Urgency  Patients   average  longest   average  longest
+      1         3       0.0        0      59.0      101
+      2        18       8.7       73      28.2       94
+      3        43      15.5      144      20.9       65
+      4        35      47.2      275      35.2       99
+      5        21     119.6      513      28.3      105
+    all       120      41.6      513      28.4      105
+
+Clock: 60 min | waiting: 5 | still to arrive: 115 | treated: 0
+ 1  Load patients from file (starts a new shift)
+ 2  Register new patient
+ 3  Treat next patient
+ 4  Show waiting list
+ 5  Find patient by ID
+ 6  Advance clock
+ 7  Treat all remaining patients
+ 8  Shift report
+ 9  Compare priority queue with FIFO queue
+ 0  Exit
+Choose: Treated 120 patients.
+
+Clock: 1758 min | waiting: 0 | still to arrive: 0 | treated: 120
+ 1  Load patients from file (starts a new shift)
+ 2  Register new patient
+ 3  Treat next patient
+ 4  Show waiting list
+ 5  Find patient by ID
+ 6  Advance clock
+ 7  Treat all remaining patients
+ 8  Shift report
+ 9  Compare priority queue with FIFO queue
+ 0  Exit
+Choose: Treated patients: 120
+Urgency  Patients  Average wait  Longest wait
+      1         3           2.0             3
+      2        18           9.9            76
+      3        43          24.4           177
+      4        35          54.7           278
+      5        21         185.3           516
+    all       120          58.7           516
+Longest waits:
+  #50   Boris Costa          urgency 5  arrived  699 min  waited 516 min
+  #55   Jakob Novak          urgency 5  arrived  740 min  waited 506 min
+  #74   Jakob Dimov          urgency 5  arrived 1001 min  waited 351 min
+  #72   Marko Rossi          urgency 5  arrived  963 min  waited 304 min
+  #1    Zoran Keller         urgency 5  arrived    0 min  waited 283 min
+Median wait: 14 min
+
+Clock: 1758 min | waiting: 0 | still to arrive: 0 | treated: 120
+ 1  Load patients from file (starts a new shift)
+ 2  Register new patient
+ 3  Treat next patient
+ 4  Show waiting list
+ 5  Find patient by ID
+ 6  Advance clock
+ 7  Treat all remaining patients
+ 8  Shift report
+ 9  Compare priority queue with FIFO queue
+ 0  Exit
+Choose: Goodbye.

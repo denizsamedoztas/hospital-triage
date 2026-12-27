@@ -1,0 +1,16 @@
+PASS  01 heap returns items in sorted order
+PASS  02 heap agrees with algs4 MinPQ (random mix)
+PASS  03 empty heap throws an exception
+PASS  04 iterating does not change the heap
+PASS  05 same urgency: earlier arrival goes first
+PASS  06 most urgent patient is treated first
+PASS  07 invalid patient data is rejected
+PASS  08 duplicate patient ID is rejected
+PASS  09 unknown ID and empty hospital
+PASS  10 status and waiting time of a patient
+PASS  11 simulation matches a hand calculation
+PASS  12 both policies treat everybody (0 to 5000)
+PASS  13 menu system and simulator agree
+PASS  14 longest waits and sorted report
+PASS  15 file: write, read back, reject a broken line
+ALL TESTS PASSED
