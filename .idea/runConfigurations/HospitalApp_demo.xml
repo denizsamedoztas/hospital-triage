@@ -1,0 +1,12 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="3 HospitalApp (demo input)" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="hospital.ui.HospitalApp" />
+    <module name="HospitalTriage" />
+    <option name="REDIRECT_INPUT" value="true" />
+    <option name="INPUT_FILE" value="$PROJECT_DIR$/data/demo_input.txt" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
